@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  font-family: "Hiragino Mincho Pro", serif;
+  background: #f7eedc;
+  color: #4b2e1e;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: white;
+  background: rgba(0,0,0,0.5);
+  padding: 20px 40px;
+}
+
+section {
+  padding: 60px 10%;
+}
+
+.concept {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.concept img {
+  width: 40%;
+  border-radius: 10px;
+}
+
+.menu {
+  background: #f1e2c8;
+}
+
+.menu-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.menu-item {
+  width: 23%;
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.access iframe {
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  background: #4b2e1e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.master-box img {
+  width: 300px;   /* 写真の横幅 */
+  border-radius: 10px;
+}
+.master-box {
+  display: flex;
+  justify-content: center;   /* 横方向中央 */
+  align-items: center;       /* 縦方向中央 */
+  gap: 40px;
+}
+.master-box img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+.owner-section {
+  max-width: 1000px;
+  margin: 0 auto;   /* 画面中央に配置 */
+}
+.concept {
+  display: flex;
+  justify-content: center;   /* 横方向の中央 */
+  align-items: center;       /* 縦方向の中央 */
+  gap: 40px;                /* 画像と文章の間隔 */
+  max-width: 1000px;        /* 横幅制限 */
+  margin: 0 auto;           /* ページ中央に配置 */
+  padding: 60px 20px;
+}
+.concept img {
+  width: 320px;
+  height: auto;
+  border-radius: 12px;
+}
+.shop-info {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #fffaf0;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.shop-info h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #5a3e2b;
+}
+
+.shop-info ul {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+  line-height: 2;
+}
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sub-menu {
+  display: none;
+  margin-top: 20px;
+  font-size: 18px;
+}
+.station {
+  font-size: 16px;
+  color: #555;
+  margin-left: 10px;
+}
